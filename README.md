@@ -1,10 +1,16 @@
 # atlas-085-vst-craft
 
-Multi-brand Rust plugin collection (6 suites, vendored `nice-plug`)
+**Step studio** · Sync tape processing and slice repeats to tempo.
+
+![Atlas 085 Step studio CLAP editor with Throw, Gate, Repeat and Bits controls](docs/screenshot.png)
+
+[More in Glitch and rhythm](https://github.com/offlineartisan/gedk-atlas#glitch-and-rhythm) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [CraftedAudio/VST_Craft](https://github.com/CraftedAudio/VST_Craft) (MIT OR Apache-2.0) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Multi-brand Rust plugin collection (6 suites, vendored `nice-plug`)
 
 ## Download (Linux & macOS CLAP)
 
