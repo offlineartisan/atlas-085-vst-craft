@@ -1,6 +1,6 @@
 [package]
 name = "atlas-085-vst-craft"
-version = "0.3.0"
+version = "0.4.0"
 edition = "2024"
 license = "MIT"
 description = "Multi-brand Rust plugin collection (6 suites, vendored `nice-plug`)"
